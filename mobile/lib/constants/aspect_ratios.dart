@@ -5,6 +5,7 @@ enum CropAspectRatio {
   original(icon: Icons.crop_original),
   ratio1x1(numerator: 1, denominator: 1),
   ratio16x9(numerator: 16, denominator: 9),
+  ratio16x10(numerator: 16, denominator: 10),
   ratio3x2(numerator: 3, denominator: 2),
   ratio7x5(numerator: 7, denominator: 5),
   ratio4x3(numerator: 4, denominator: 3),
